@@ -126,5 +126,5 @@ stages:
       size: 159
     - path: src/model/register_model.py
       hash: md5
-      md5: ad1b519f9893e86aee1d7dc29911aab7
-      size: 2519
+      md5: 0b435d22e6e6fe677250c6a47fd5701b
+      size: 2625
