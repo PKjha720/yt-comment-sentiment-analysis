@@ -158,17 +158,18 @@ def main():
             # Infer the signature
             signature = infer_signature(input_example, model.predict(X_test_tfidf[:5]))  # <--- Added for signature
 
-            # Log model with signature
-            mlflow.sklearn.log_model(
+            # Log model with signature and get model info
+            model_info = mlflow.sklearn.log_model(
                 model,
                 "lgbm_model",
-                signature=signature,  # <--- Added for signature
-                input_example=input_example  # <--- Added input example
-            )
+                signature=signature,
+                input_example=input_example
+                )
+            # Get actual S3 artifact URI (instead of model registry URI)
+            s3_path = mlflow.get_artifact_uri("lgbm_model")
 
-            # Save model info
-            model_path = "lgbm_model"
-            save_model_info(run.info.run_id, model_path, 'experiment_info.json')
+            # Save actual S3 model URI
+            save_model_info(run.info.run_id, s3_path, 'experiment_info.json')
 
             # Log the vectorizer as an artifact
             mlflow.log_artifact(os.path.join(root_dir, 'tfidf_vectorizer.pkl'))

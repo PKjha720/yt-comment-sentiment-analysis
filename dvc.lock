@@ -106,8 +106,8 @@ stages:
       size: 4119941
     - path: src/model/model_evaluation.py
       hash: md5
-      md5: 6d6673ac2794cc7f0491e0de138c0fce
-      size: 7295
+      md5: 6faba828a96e4ac7c16832885c98b552
+      size: 7377
     - path: tfidf_vectorizer.pkl
       hash: md5
       md5: 7b53c7012dd0ca27b602d462304cdf9c

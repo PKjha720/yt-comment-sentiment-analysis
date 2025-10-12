@@ -1,4 +1,4 @@
 {
-    "run_id": "e0be36acb91948d4860d494bcd37bfbc",
-    "model_path": "lgbm_model"
+    "run_id": "27358101bf5544be8deba224b36581a8",
+    "model_path": "s3://prabhat-mlflow-bucket/381158486230432169/27358101bf5544be8deba224b36581a8/artifacts/lgbm_model"
 }
